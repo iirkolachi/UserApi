@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/users",
+    "queryParameters": {
+      "gender": {
+        "equalTo": "unknown"
+      }
+    }
+  },
+  "response": {
+    "status": 422
+  }
+}
